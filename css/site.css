@@ -174,7 +174,7 @@ p{text-wrap:pretty}
 .rodape{text-align:center;padding:clamp(80px,10vw,130px) 20px 110px;font-size:.88rem;color:var(--ink2)}
 .rodape-flor{width:34px;height:34px;color:var(--forte);margin-bottom:10px}
 .rodape p{margin:4px 0}
-.cred a{color:var(--ink);font-weight:500}
+.cred a,.cred span{color:var(--ink);font-weight:500}
 
 /* barra de escolha */
 .escolha{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));z-index:45;transform:translateX(-50%);display:flex;align-items:center;gap:14px;width:min(720px,calc(100% - 24px));padding:10px 10px 10px 18px;background:var(--branco);border:1px solid var(--linha);box-shadow:0 10px 30px rgba(74,56,50,.14);animation:sobeBarra .4s var(--ease)}

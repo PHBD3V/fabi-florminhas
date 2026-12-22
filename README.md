@@ -1,4 +1,4 @@
-# Fabi Florminhas · prévia LRGZ
+# Fabi Florminhas · prévia PHB
 
 Prévia do site da Fabi Florminhas (@fabiflorminhas): forminhas em flor para doces finos, por Fabiane M. Barbosa.
 
